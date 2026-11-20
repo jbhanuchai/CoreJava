@@ -6,7 +6,6 @@ out/
 .idea/
 *.class
 *.iml
-/src/day01/
 
 ### Eclipse ###
 .apt_generated
