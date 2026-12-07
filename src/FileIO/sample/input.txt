@@ -1,0 +1,4 @@
+Hello Java
+File handling is useful
+Practice programming daily
+Learn exception handling
